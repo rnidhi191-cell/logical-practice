@@ -1,3 +1,4 @@
+// / ### 🔹 String Interview Questions (with expected output)
 //  q-1write a program to find longest word in sentence
 // let sentence="i am nidhi from udaipur rajsthan hello from my side";
 // let longest="";
@@ -139,3 +140,176 @@
 //         }
 //     }
 // }console.log(arr)
+
+//  ✅ Array Logical Questions (with Output)
+
+// 1. **Reverse an Array**
+//    👉 Input: `[1,2,3,4,5]`
+// let arr=[1,2,3,4,5];
+// let rev=[];
+// for(let i=arr.length-1;i>=0;i--){
+// rev.push(arr[i])
+// }console.log(rev)
+// console.log("largest num of arr:",rev[0],"smallest num of arr:",rev[4])
+
+//  2. **Find Largest and Smallest Number**
+//  3. **Remove Duplicates from Array**
+//    👉 Input: `[1,2,2,3,4,4,5]`
+// let arr=[1,2,3,3,4,4,5];
+// let unique=[];
+// let count={};
+// for(let val of arr){
+//     count[val]=(count[val]||0)+1
+//     if(count[val]===1){
+//         unique.push(val)
+//     }
+// }console.log(unique);
+// console.log(count)
+
+// / 4. **Find Missing Number in Sequence**
+//    👉 Input: `[1,2,3,5]`
+//    👉 Output: `4`
+// let arr=[1,2,3,5];
+// let n=arr.length+1;
+// let avglength=n*(n+1)/2
+// console.log(avglength)
+// let sum=0;
+// for(let val of arr){
+// sum+=val;
+// }console.log(sum)
+// let miss=avglength-sum;
+// console.log(miss)
+
+// 5. **Find First Non-Repeating Element**
+//    👉 Input: `[2,3,4,2,3,5]`
+//    👉 Output: `4`
+
+// let arr=[2,3,4,2,3,5];
+// let count={};
+// let unique=[];
+// for(let val of arr){
+//     count[val]=(count[val]||0)+1
+// }
+// for(let val of arr){
+//     if(count[val]===1){
+//         console.log("first non repeating",val);
+//         break
+//     }
+// }
+
+//  6. **Flatten Nested Array**
+//    👉 Input: `[1, [2, [3,4]], 5]`
+//    👉 Output: `[1,2,3,4,5]`
+// let arr=[1,[2,[3,4]],5];
+
+// function flatarray(arr){
+//    let result=[];
+//     for(let val of arr){
+//     if(Array.isArray(val)){
+// result.push(...flatarray(val))
+//     }else{
+//         result.push(val)
+//     }
+// }return result;
+// }console.log(flatarray(arr))
+
+//  7. **Find Second Largest Number**
+//    👉 Input: `[10, 40, 30, 20]`
+//    👉 Output: `30`
+// let arr=[10,30,20,40];
+// let val=arr.sort()
+// console.log(val)
+// let a=arr.length-2
+// console.log(`second largest num is:${arr[a]}`)
+    // 8. **Count Frequency of Elements**
+//    👉 Input: `[1,2,2,3,3,3]`
+// let arr=[1,2,2,3,4,4,5,3,2,2]
+// let count={};
+// for(let val of arr){
+//     count[val]=(count[val]||0)+1
+// }console.log(count)
+
+
+
+// 10. **Check if Two Arrays are Equal (ignoring order)**
+//     👉 Input: `[1,2,3]` and `[3,2,1]`
+//     👉 Output: `true`
+// 2 array ko cmare krne k liye join use krte h
+// let arr1=[1,2,3]
+// let arr2=[3,2,1]
+// let new1=arr1.reverse()
+// console.log(new1)
+// if(new1.join()==arr2.join()){
+//     console.log("true")
+// }else{
+//     console.log("false")
+// }
+
+// 11. **Find Intersection of Two Arrays**
+//     👉 Input: `[1,2,3,4]` and `[3,4,5,6]`
+
+// //     👉 Output: `[3,4]`
+// let a1=[1,2,3,4]
+// let a2=[3,4,5,6];
+// let c=[...a1,...a2]
+// console.log(c)
+// let duplicate=[];
+// let count={};
+// for(let val of c){
+//     count[val]=(count[val]||0)+1
+//     if(count[val]!==1){
+//         duplicate.push(val)
+//     }
+// }console.log(duplicate)
+// // shorter nd clean way
+// let Intersections=a1.filter(val=>a2.includes(val))
+// console.log(Intersections)
+
+// 12. **Find Union of Two Arrays**
+//     👉 Input: `[1,2,3]` and `[3,4,5]`
+//     👉 Output: `[1,2,3,4,5]`
+
+// let a1=[1,2,3]
+// let a2=[3,4,5];
+// let union=a1.concat(a2.filter(val=>!a1.includes(val)))
+// console.log(union)
+
+// 15. **Check if Array is Palindrome**
+//     👉 Input: `[1,2,3,2,1]`
+//     👉 Output: `true`
+// let arr=[1,2,3,2,1,4];
+// let rev=[...arr].reverse();
+// console.log(rev)
+
+// if(arr.join()===rev.join()){
+// console.log("it is ispalindrome")
+// }else{
+//     console.log("it is not ispalindrome")
+// }
+//  Arrays cannot be compared directly using ===
+//  13. **Move All Zeros to End**
+//     👉 Input: `[0,1,0,3,12]`
+//     👉 Output: `[1,3,12,0,0]`
+let arr=[0,1,2,0,3,0,4];
+let match=0;
+let result=[];
+let newarr=[];
+for(let val of arr){
+    if(match===val){
+        result.push(val)
+    }else{
+        newarr.push(val)
+    }
+}console.log([...newarr,...result])
+
+
+//  9. **Rotate Array by k Steps**sajnnnaa////////./
+//    👉 Input: `[1,2,3,4,5], k=2`
+//    👉 Output: `[4,5,1,2,3]`
+// let arr=[1,2,3,4,5];
+// let k=4;
+// let k1=arr.slice(-k);
+// console.log(k1)
+// let k2=arr.splice(0,arr.length-k)
+// console.log(k2)
+// console.log([...k1,...k2])
